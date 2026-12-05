@@ -1,0 +1,19 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'mock.ig'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.instagram.android'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName 'mock'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FAFAF7</color>
+    <color name="text">#1C1C1A</color>
+    <color name="text_secondary">#6A6A66</color>
+    <color name="divider">#E3E3DD</color>
+    <color name="accent">#2F6F4F</color>
+    <color name="bad">#B4472F</color>
+    <color name="off">#9A9A95</color>
+    <color name="cat_tab">#C4533A</color>
+    <color name="cat_opened">#D9A441</color>
+    <color name="cat_home">#3F7CAC</color>
+    <color name="cat_stories">#7A6C8F</color>
+    <bool name="light_bars">true</bool>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ReelBlock</string>
+    <string name="service_description">Closes Instagram Reels as soon as they open, stops home-feed scrolling and sends you to Messages. It only looks at which Instagram screen is showing (layout IDs), never at text, messages or media, and it gets events from the Instagram app only. Of other apps it sees just which one is in front, to know when you leave Instagram. Nothing is sent anywhere; the app has no internet permission.</string>
+
+    <string name="status_on">Blocking is on</string>
+    <string name="status_off">Blocking is off</string>
+    <string name="setup_hint">Turn on ReelBlock in accessibility settings. If Android says the setting is restricted, open App info, tap the three dots and choose Allow restricted settings.</string>
+    <string name="open_settings">Open accessibility settings</string>
+
+    <string name="section_block">What to block</string>
+    <string name="block_reels">Reels</string>
+    <string name="strict">Single reels from chats and the feed</string>
+    <string name="strict_hint">When off, a reel a friend sent still plays. Swiping to the next one closes it.</string>
+    <string name="block_home">Home feed scrolling</string>
+    <string name="block_home_hint">Scrolling down sends you to Messages. The stories row still works.</string>
+    <string name="block_stories">Stories</string>
+    <string name="start_messages">Open Instagram on Messages</string>
+    <string name="start_messages_hint">Opening Instagram on the home feed switches to Messages. The Reels tab also sends you there.</string>
+
+    <string name="section_today">Today</string>
+    <string name="count_caption">blocked attempts</string>
+    <string name="view_stats">View stats</string>
+    <string name="toast_blocked">Reels are blocked</string>
+    <string name="toast_home">Home feed scrolling is blocked</string>
+    <string name="privacy">No internet permission, no account, no analytics, no third-party code. Inside Instagram the service reads screen layout IDs, never text or media. Of other apps it sees only which one is in front, to know when you leave Instagram.</string>
+
+    <string name="stats_title">Stats</string>
+    <string name="range_days">%d days</string>
+    <string name="total_caption">blocked attempts in the last %d days</string>
+    <string name="compare_fewer">%1$d%% fewer than the %2$d days before (%3$d)</string>
+    <string name="compare_more">%1$d%% more than the %2$d days before (%3$d)</string>
+    <string name="compare_same">Same as the %1$d days before</string>
+    <string name="compare_none_before">Nothing recorded in the %1$d days before</string>
+    <string name="stats_today">Today %1$d, yesterday %2$d</string>
+    <string name="section_category">By category</string>
+    <string name="section_per_day">Per day</string>
+    <string name="chart_today">Today</string>
+    <string name="trend_down">down %d%%</string>
+    <string name="trend_up">up %d%%</string>
+    <string name="trend_same">same</string>
+    <string name="trend_new">new</string>
+    <string name="cat_reels_tab">Reels tab</string>
+    <string name="cat_reel_opened">Reels from chats or feed</string>
+    <string name="cat_home">Home feed scrolling</string>
+    <string name="cat_stories">Stories</string>
+    <string name="col_day">Day</string>
+    <string name="col_tab">Tab</string>
+    <string name="col_opened">Chat</string>
+    <string name="col_home">Home</string>
+    <string name="col_stories">Story</string>
+    <string name="col_total">Total</string>
+    <string name="clear">Clear stats</string>
+    <string name="clear_confirm">Delete all stats?</string>
+    <string name="stats_privacy">Only daily counts are kept, on this phone, for 200 days. Nothing about what you watched is recorded.</string>
+</resources>

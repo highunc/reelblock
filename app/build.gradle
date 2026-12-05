@@ -1,0 +1,51 @@
+plugins {
+    id 'com.android.application'
+}
+
+def ksFile = System.getenv('REELBLOCK_KEYSTORE')
+
+android {
+    namespace 'app.reelblock'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'app.reelblock'
+        minSdk 26
+        targetSdk 35
+        versionCode 5
+        versionName '1.3.1'
+    }
+
+    signingConfigs {
+        if (ksFile) {
+            release {
+                storeFile file(ksFile)
+                storePassword System.getenv('REELBLOCK_KEYSTORE_PASSWORD')
+                keyAlias 'reelblock'
+                keyPassword System.getenv('REELBLOCK_KEYSTORE_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            vcsInfo.include false
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            if (ksFile) signingConfig signingConfigs.release
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    dependenciesInfo {
+        includeInApk false
+        includeInBundle false
+    }
+}
+
+// No dependencies: the app uses only the Android framework.
